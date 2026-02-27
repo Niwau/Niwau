@@ -1,6 +1,6 @@
 <!-- Banner -->
 <div align="center">
-  <img width="100%" src="https://preview.redd.it/sr7xok3z85p91.gif?width=1080&crop=smart&format=png8&s=1d35ae970bfcd22c7dacd2943bafe6fe48b70e2f">
+  <img width="100%" src="https://images.hive.blog/0x0/https://pa1.narvii.com/6692/b7aa24b579783acb8ba4e98283a2544f8e640e65_hq.gif">
 </div>
 
 <!-- Badges -->
