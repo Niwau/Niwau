@@ -1,6 +1,6 @@
 <!-- Banner -->
 <div align="center">
-  <img width="100%" src="https://wallpapercave.com/wp/wp15375492.png">
+  <img width="100%" src="https://rottendenpawitch.wordpress.com/wp-content/uploads/2021/02/eze6d7k.png">
 </div>
 
 <!-- Badges -->
